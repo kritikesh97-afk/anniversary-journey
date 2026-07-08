@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  overscroll-behavior: none;
+  touch-action: pan-y;
+}
+
+body {
+  font-family: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  color: #fff;
+  background-color: #1e112a;
+}
+
+.bg-sunset {
+  background: radial-gradient(ellipse at 20% 20%, #3d0c2f 0%, #1e112a 45%, #1e112a 100%),
+    radial-gradient(ellipse at 80% 80%, #fbcfe8 0%, #3d0c2f 40%, transparent 70%),
+    linear-gradient(135deg, #1e112a, #3d0c2f, #1e112a, #fbcfe8, #1e112a);
+  background-size: 200% 200%, 200% 200%, 400% 400%;
+  animation: gradientShift 18s ease infinite;
+}
+
+.glass {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+  border-radius: 24px;
+}
+
+.cta-gradient {
+  background-image: linear-gradient(to right, #ec4899, #a855f7, #4f46e5);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.text-outline-blush {
+  -webkit-text-stroke: 1px rgba(251, 207, 232, 0.4);
+}
